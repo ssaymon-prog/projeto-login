@@ -17,14 +17,13 @@
 
     section#login > div#formulario {
         width: 50%;
+        height: 100%;
         float: right;
         box-sizing: border-box;
         padding: 20px;
-        heiz
     }
 
     /* Organização dos campos */
-    
 
     section#login > div#formulario .campo input {
         flex: 1;
