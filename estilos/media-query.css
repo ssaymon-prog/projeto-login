@@ -5,7 +5,7 @@
     section#login {
         width: 90vw;
         padding: 0;
-        height: 500px;
+        height: 340px;
     }
 
     section#login > div#imagem {
@@ -20,15 +20,11 @@
         float: right;
         box-sizing: border-box;
         padding: 20px;
+        heiz
     }
 
     /* Organização dos campos */
-    section#login > div#formulario .campo {
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        padding: 5px;
-    }
+    
 
     section#login > div#formulario .campo input {
         flex: 1;
@@ -48,6 +44,7 @@
     section#login {
         width: 990px;
         padding: 0;
+        height: 320px;
     }
 
     section#login > div#imagem {
